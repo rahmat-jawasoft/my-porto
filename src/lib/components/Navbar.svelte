@@ -26,7 +26,7 @@
 <header id="top" class="navbar">
   <div class="app-shell nav-inner">
     <a class="brand" href="#top" onclick={close} aria-label="Back to top">
-      <span class="logo" aria-hidden="true">RA</span>
+      <img class="logo" src="/avatar-caricature.svg" alt="" width="38" height="38" />
       <span class="brand-name">Rahmat Aditya Qudaedah</span>
     </a>
 
@@ -97,17 +97,24 @@
   }
 
   .logo {
-    display: grid;
-    place-items: center;
+    display: block;
     width: 38px;
     height: 38px;
     border: 2px solid var(--border);
     border-radius: 999px;
-    background: var(--accent);
-    color: #ffffff;
-    font-family: var(--font-display);
-    font-size: 0.78rem;
-    font-weight: 700;
+    object-fit: cover;
+    background: var(--accent-2);
+    animation: avatar-bob 4s ease-in-out infinite;
+  }
+
+  @keyframes avatar-bob {
+    0%,
+    100% {
+      transform: rotate(-3deg) translateY(0);
+    }
+    50% {
+      transform: rotate(3deg) translateY(-2px);
+    }
   }
 
   .brand-name {
