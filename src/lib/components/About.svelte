@@ -24,7 +24,8 @@
         <p class="bio-secondary">
           My recent work spans micro-frontends at scale, data-heavy dashboards, Keycloak SSO and
           offline-first apps. I prefer small, focused components and code that the next person can
-          understand quickly.
+          understand quickly. I also contributed bug fixes and features to open-source projects
+          during HacktoberFest 2020–2021.
         </p>
       </div>
 

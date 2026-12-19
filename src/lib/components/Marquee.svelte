@@ -72,4 +72,10 @@
       transform: translateX(-50%);
     }
   }
+
+  @media (prefers-reduced-motion: reduce) {
+    .track {
+      animation: none;
+    }
+  }
 </style>

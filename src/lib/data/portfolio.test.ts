@@ -19,9 +19,10 @@ describe('portfolio content', () => {
     ]);
   });
 
-  it('adds a live demo link to exactly three projects', () => {
-    expect(projects.filter((project) => project.demo)).toHaveLength(3);
+  it('adds a live demo link only to projects with a working deployment', () => {
+    expect(projects.filter((project) => project.demo)).toHaveLength(2);
     expect(projects.find((project) => project.title === 'dkriuk-apps')?.demo).toBeUndefined();
+    expect(projects.find((project) => project.title === 'pokemon-awesome')?.demo).toBeUndefined();
     expect(projects.find((project) => project.title === 'order-management-app')?.demo).toBeUndefined();
     expect(projects.find((project) => project.title === 'Ethereum-Evote')?.demo).toBeUndefined();
   });

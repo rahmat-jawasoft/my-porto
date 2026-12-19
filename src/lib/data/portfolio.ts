@@ -55,7 +55,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     label: 'Frontend',
-    items: ['React', 'Next.js 13/14/15', 'Tailwind CSS', 'Ant Design', 'MUI', 'React Query', 'React Hook Form', 'Redux Toolkit']
+    items: ['React', 'Next.js 13/14/15', 'HTML', 'CSS', 'Tailwind CSS', 'Ant Design', 'MUI', 'React Query', 'React Hook Form', 'Redux Toolkit']
   },
   {
     label: 'Backend & Data',
@@ -63,7 +63,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     label: 'Tools & Practices',
-    items: ['Docker', 'Git', 'Webpack / CRACO', 'Keycloak', 'JWT', 'Zod', 'Axios', 'Swagger / OpenAPI', 'JIRA', 'TestLink']
+    items: ['Docker', 'Git', 'Webpack / CRACO', 'Keycloak', 'JWT', 'Zod', 'Axios', 'Postman', 'Thunder Client', 'Swagger / OpenAPI', 'JIRA', 'TestLink']
   }
 ];
 
@@ -129,8 +129,7 @@ export const projects: Project[] = [
       'A Pokédex-style web app showing types, sprites, abilities, base stats and moves. Includes authentication state via React Context with localStorage persistence.',
     year: '2025',
     tags: ['Next.js 15', 'TypeScript', 'React Query', 'PokeAPI', 'Tailwind'],
-    repo: 'https://github.com/adityaqudaedah/pokemon-awesome',
-    demo: 'https://pokemon-awesome-pied.vercel.app'
+    repo: 'https://github.com/adityaqudaedah/pokemon-awesome'
   },
   {
     title: 'order-management-app',
