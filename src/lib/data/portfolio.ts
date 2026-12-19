@@ -32,10 +32,10 @@ export const profile = {
   github: ['https://github.com/adityaqudaedah', 'https://github.com/rahmat-jawasoft'],
   summary:
     "I'm a frontend-focused software engineer with 5+ years building React and Next.js products — from micro-frontends and data-heavy dashboards to SSO and supply-chain tools. I care about maintainable code and measurable UI improvements.",
-  stats: ['5+ years experience', '6 featured projects', '2 GitHub profiles'],
+  stats: ['5+ years experience', '7 featured projects', '2 GitHub profiles'],
   statItems: [
     { value: '5+', label: 'Years experience' },
-    { value: '6', label: 'Featured projects' },
+    { value: '7', label: 'Featured projects' },
     { value: '2', label: 'GitHub profiles' }
   ]
 };
@@ -129,11 +129,20 @@ export const experiences: Experience[] = [
 
 export const projects: Project[] = [
   {
+    title: 'Makan',
+    description:
+      'Public web for Makan, a food diary that helps people decide what to order. Live at makanofficial.com with English and Indonesian pages, live Firestore aggregates and public Eat-or-Yeet standings.',
+    year: '2026',
+    tags: ['Next.js 16', 'React 19', 'next-intl', 'Firebase', 'Tailwind'],
+    repo: 'https://github.com/jawasoft-services/makan-web',
+    demo: 'https://www.makanofficial.com'
+  },
+  {
     title: 'dkriuk-apps',
     description:
-      'Side project — an offline-first POS and finance PWA for a fried-chicken stall. React 19, TypeScript and Dexie/IndexedDB keep it usable without a connection, with optional Supabase sync.',
+      'Side project — an offline-first POS and finance PWA for a fried-chicken stall. Dexie/IndexedDB is the source of truth, with two-way Supabase sync (push queue and pull on refresh), store accounts with password recovery and device switching, PIN lock, backups, CSV export and WhatsApp receipts. Menus and stock are grouped by category with gram-level units; Indonesian UI, strict TypeScript, tested and ready for Cloudflare Pages.',
     year: '2026',
-    tags: ['Side project', 'React 19', 'TypeScript', 'Vite', 'Dexie'],
+    tags: ['Side project', 'React 19', 'TypeScript', 'Supabase', 'Dexie'],
     repo: 'https://github.com/rahmat-jawasoft/dkriuk-apps'
   },
   {

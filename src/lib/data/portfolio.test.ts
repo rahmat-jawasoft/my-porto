@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { experiences, profile, projects, skillGroups } from './portfolio';
 
 describe('portfolio content', () => {
-  it('contains exactly six curated projects and five experiences', () => {
-    expect(projects).toHaveLength(6);
+  it('contains exactly seven curated projects and five experiences', () => {
+    expect(projects).toHaveLength(7);
     expect(experiences).toHaveLength(5);
     expect(skillGroups).toHaveLength(4);
   });
@@ -25,6 +25,7 @@ describe('portfolio content', () => {
 
   it('shows the intended projects', () => {
     expect(projects.map((project) => project.title)).toEqual([
+      'Makan',
       'dkriuk-apps',
       'pokemon-awesome',
       'order-management-app',
@@ -32,10 +33,16 @@ describe('portfolio content', () => {
       'ask-by-rahmat',
       'Ethereum-Evote'
     ]);
+    expect(projects[0].description).toContain('makanofficial.com');
+    expect(projects[1].description).toContain('two-way Supabase sync');
+    expect(profile.statItems[1].value).toBe('7');
   });
 
   it('adds a live demo link only to projects with a working deployment', () => {
-    expect(projects.filter((project) => project.demo)).toHaveLength(2);
+    expect(projects.filter((project) => project.demo)).toHaveLength(3);
+    expect(projects.find((project) => project.title === 'Makan')?.demo).toBe(
+      'https://www.makanofficial.com'
+    );
     expect(projects.find((project) => project.title === 'dkriuk-apps')?.demo).toBeUndefined();
     expect(projects.find((project) => project.title === 'pokemon-awesome')?.demo).toBeUndefined();
     expect(projects.find((project) => project.title === 'order-management-app')?.demo).toBeUndefined();
