@@ -77,7 +77,8 @@ export const experiences: Experience[] = [
       'Implemented realtime Chat with My Shipmates for the TWS Member App and fixed Notebook new-message sending.',
       'Built the core UGC reporting and moderation system, People Search for Find Friends and the Profile “Today” Meal Card for Makan.',
       'Fixed the Enhanced/Notebook skin revert and reunion notifications, and added the ROH Return-to-App button in TWS.',
-      'Migrated the TWS app repository from CodeCommit to GitHub, preserving the full commit history.'
+      'Migrated the TWS app repository from CodeCommit to GitHub, preserving the full commit history.',
+      'Migrated the blog to the main GTM/GA4 property with CTA/promo events, signup key events and a GA4 funnel.'
     ]
   },
   {
