@@ -9,7 +9,7 @@
     <div class="section-head">
       <div>
         <p class="eyebrow">03 / Projects</p>
-        <h2 id="projects-title">Selected<br />work</h2>
+        <h2 id="projects-title">Selected{' '}<br />work</h2>
       </div>
       <p class="lead">A mix of production work, client apps and experiments.</p>
     </div>

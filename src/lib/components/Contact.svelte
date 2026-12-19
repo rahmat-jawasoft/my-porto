@@ -8,7 +8,7 @@
   <div class="app-shell">
     <p class="eyebrow">04 / Contact</p>
     <h2 id="contact-title" class="contact-title">
-      <span class="solid">Let's build</span>
+      <span class="solid">Let's build</span>{' '}
       <span class="outline-bone">something.</span>
     </h2>
     <p class="intro">
@@ -152,7 +152,7 @@
   .item-label {
     flex: 0 0 64px;
     font-family: var(--font-mono);
-    font-size: 0.66rem;
+    font-size: 0.72rem;
     font-weight: 500;
     letter-spacing: 0.1em;
     text-transform: uppercase;

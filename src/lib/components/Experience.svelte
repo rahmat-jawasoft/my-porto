@@ -8,7 +8,7 @@
     <div class="section-head">
       <div>
         <p class="eyebrow">02 / Experience</p>
-        <h2 id="experience-title">Where I've<br />worked</h2>
+        <h2 id="experience-title">Where I've{' '}<br />worked</h2>
       </div>
       <p class="lead">
         Four roles across product companies and education — from payments and supply chain to
@@ -89,7 +89,7 @@
     color: #ffffff;
     padding: 3px 9px;
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 0.08em;
   }
@@ -99,7 +99,7 @@
     background: var(--accent-2);
     padding: 3px 10px;
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 600;
     text-transform: uppercase;
   }
@@ -124,7 +124,7 @@
   .location {
     margin-top: 4px;
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--text-muted);

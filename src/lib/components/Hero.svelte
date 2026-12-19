@@ -11,7 +11,7 @@
       </p>
 
       <h1 id="hero-title">
-        <span class="hero-solid">Hi, I'm</span>
+        <span class="hero-solid">Hi, I'm</span>{' '}
         <span class="accent-bar" aria-hidden="true"></span>
         <span class="hero-outline outline-ink">Rahmat.</span>
       </h1>
@@ -155,10 +155,10 @@
   .stat-label {
     max-width: 96px;
     font-family: var(--font-mono);
-    font-size: 0.68rem;
+    font-size: 0.75rem;
     font-weight: 500;
-    letter-spacing: 0.12em;
-    line-height: 1.5;
+    letter-spacing: 0.1em;
+    line-height: 1.45;
     text-transform: uppercase;
     text-align: right;
     color: var(--text-muted);
@@ -170,7 +170,6 @@
     background: var(--border);
     color: var(--bg);
     padding: 24px 20px;
-    margin-right: -24px;
   }
 
   .note-icon {
@@ -210,10 +209,6 @@
       border-left: 0;
       border-top: 3px solid var(--border);
       padding-left: 0;
-    }
-
-    .hero-note {
-      margin-right: 0;
     }
   }
 

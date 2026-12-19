@@ -10,7 +10,7 @@
     <div class="section-head">
       <div>
         <p class="eyebrow">01 / About</p>
-        <h2 id="about-title">A little<br />about me</h2>
+        <h2 id="about-title">A little{' '}<br />about me</h2>
       </div>
       <p class="lead">
         Micro-frontends, data-heavy dashboards, SSO and offline-first apps — built with care for
@@ -189,7 +189,7 @@
     border: 2px solid var(--border);
     background: var(--accent-2);
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.82rem;
     font-weight: 600;
   }
 

@@ -51,7 +51,7 @@
     display: inline-flex;
     align-items: center;
     font-family: var(--font-display);
-    font-size: 0.8rem;
+    font-size: 0.875rem;
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;

@@ -55,7 +55,7 @@
 
   .year {
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 500;
     letter-spacing: 0.08em;
     color: var(--text-muted);
@@ -66,7 +66,7 @@
     background: var(--accent-2);
     padding: 2px 8px;
     font-family: var(--font-display);
-    font-size: 0.66rem;
+    font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -126,9 +126,9 @@
     gap: 6px;
     border: 2px solid var(--border);
     background: var(--bg);
-    padding: 6px 10px;
+    padding: 7px 11px;
     font-family: var(--font-display);
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.04em;
     text-transform: uppercase;
