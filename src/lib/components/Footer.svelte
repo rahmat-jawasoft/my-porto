@@ -14,7 +14,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <div class="brand-row">
-          <img class="logo" src="/avatar-caricature.svg" alt="" width="36" height="36" />
+          <img class="logo" src="/avatar-caricature.jpg" alt="" width="36" height="36" />
           <span class="name">Rahmat Aditya Qudaedah</span>
         </div>
         <p class="tagline">

@@ -26,7 +26,7 @@
 <header id="top" class="navbar">
   <div class="app-shell nav-inner">
     <a class="brand" href="#top" onclick={close} aria-label="Back to top">
-      <img class="logo" src="/avatar-caricature.svg" alt="" width="38" height="38" />
+      <img class="logo" src="/avatar-caricature.jpg" alt="" width="38" height="38" />
       <span class="brand-name">Rahmat Aditya Qudaedah</span>
     </a>
 
