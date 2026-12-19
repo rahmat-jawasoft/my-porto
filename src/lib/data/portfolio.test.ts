@@ -15,8 +15,10 @@ describe('portfolio content', () => {
       period: 'Mar 2025 – Present'
     });
     expect(profile.statItems[0].value).toBe('5+');
-    expect(experiences[0].bullets[0]).toContain('74 closed issues');
+    expect(experiences[0].bullets).toHaveLength(4);
+    expect(experiences[0].bullets[0]).toContain('realtime Chat');
     expect(experiences[0].bullets.join(' ')).not.toMatch(/#\d+/);
+    expect(experiences[0].bullets.join(' ')).not.toMatch(/JSSteady|App Review Guidelines|Large Photo Plaque/);
   });
 
   it('shows the intended projects', () => {
