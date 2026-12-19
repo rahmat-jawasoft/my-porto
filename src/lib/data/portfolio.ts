@@ -31,10 +31,10 @@ export const profile = {
   cvUrl: '/rahmat-aditya-qudaedah-cv.pdf',
   github: ['https://github.com/adityaqudaedah', 'https://github.com/rahmat-jawasoft'],
   summary:
-    "I'm a frontend-focused software engineer with 3+ years building React and Next.js products — from micro-frontends and data-heavy dashboards to SSO and supply-chain tools. I care about maintainable code and measurable UI improvements.",
-  stats: ['3+ years experience', '6 featured projects', '2 GitHub profiles'],
+    "I'm a frontend-focused software engineer with 5+ years building React and Next.js products — from micro-frontends and data-heavy dashboards to SSO and supply-chain tools. I care about maintainable code and measurable UI improvements.",
+  stats: ['5+ years experience', '6 featured projects', '2 GitHub profiles'],
   statItems: [
-    { value: '3+', label: 'Years experience' },
+    { value: '5+', label: 'Years experience' },
     { value: '6', label: 'Featured projects' },
     { value: '2', label: 'GitHub profiles' }
   ]
@@ -68,6 +68,16 @@ export const skillGroups: SkillGroup[] = [
 ];
 
 export const experiences: Experience[] = [
+  {
+    role: 'Software Engineer',
+    company: 'JawaSoft',
+    location: 'Jakarta, ID',
+    period: 'Mar 2025 – Present',
+    bullets: [
+      'Developing and maintaining web applications with React, TypeScript and Next.js.',
+      'Collaborating with product and engineering teams on UI improvements and API integrations.'
+    ]
+  },
   {
     role: 'React Js Developer',
     company: 'PT. Electronic Data Interchange Indonesia',
@@ -118,9 +128,9 @@ export const projects: Project[] = [
   {
     title: 'dkriuk-apps',
     description:
-      'Offline-first POS and finance PWA for a fried-chicken stall. React 19, TypeScript and Dexie/IndexedDB keep the app usable without a connection, with optional Supabase sync.',
+      'Side project — an offline-first POS and finance PWA for a fried-chicken stall. React 19, TypeScript and Dexie/IndexedDB keep it usable without a connection, with optional Supabase sync.',
     year: '2026',
-    tags: ['React 19', 'TypeScript', 'Vite', 'Dexie', 'Supabase'],
+    tags: ['Side project', 'React 19', 'TypeScript', 'Vite', 'Dexie'],
     repo: 'https://github.com/rahmat-jawasoft/dkriuk-apps'
   },
   {

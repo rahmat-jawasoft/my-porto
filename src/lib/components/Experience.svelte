@@ -11,8 +11,8 @@
         <h2 id="experience-title">Where I've{' '}<br />worked</h2>
       </div>
       <p class="lead">
-        Four roles across product companies and education — from payments and supply chain to
-        internal tools.
+        Five roles across product companies, education and current engineering work — from
+        payments and supply chain to internal tools.
       </p>
     </div>
 

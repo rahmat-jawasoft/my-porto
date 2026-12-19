@@ -2,10 +2,19 @@ import { describe, expect, it } from 'vitest';
 import { experiences, profile, projects, skillGroups } from './portfolio';
 
 describe('portfolio content', () => {
-  it('contains exactly six curated projects and four experiences', () => {
+  it('contains exactly six curated projects and five experiences', () => {
     expect(projects).toHaveLength(6);
-    expect(experiences).toHaveLength(4);
+    expect(experiences).toHaveLength(5);
     expect(skillGroups).toHaveLength(4);
+  });
+
+  it('puts the current JawaSoft role first', () => {
+    expect(experiences[0]).toMatchObject({
+      role: 'Software Engineer',
+      company: 'JawaSoft',
+      period: 'Mar 2025 – Present'
+    });
+    expect(profile.statItems[0].value).toBe('5+');
   });
 
   it('shows the intended projects', () => {
