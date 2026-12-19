@@ -40,5 +40,6 @@ describe('portfolio content', () => {
     expect(profile.phoneLabel).toBe('+62 859-7316-2728');
     expect(profile.github).toHaveLength(2);
     expect(profile.linkedin).toBe('https://www.linkedin.com/in/rahmatadityaqudaedah');
+    expect(profile.cvUrl).toBe('/rahmat-aditya-qudaedah-cv.pdf');
   });
 });

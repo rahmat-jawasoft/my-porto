@@ -20,6 +20,16 @@
     property="og:description"
     content="Selected work, experience and skills of Rahmat Aditya Qudaedah."
   />
+  <meta property="og:image" content="/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rahmat Aditya Qudaedah — Software Engineer" />
+  <meta
+    name="twitter:description"
+    content="Selected work, experience and skills of Rahmat Aditya Qudaedah."
+  />
+  <meta name="twitter:image" content="/og-image.png" />
 </svelte:head>
 
 <Navbar />

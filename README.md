@@ -4,6 +4,12 @@ Single-page English portfolio built with SvelteKit, TypeScript and Tailwind CSS 
 curated from the CV and the `adityaqudaedah` / `rahmat-jawasoft` GitHub accounts into
 `src/lib/data/portfolio.ts` (no runtime GitHub API calls).
 
+## Features
+
+- Downloadable CV (`static/rahmat-aditya-qudaedah-cv.pdf`) linked from the hero, mobile menu and contact section.
+- Contact form that opens the visitor's email client with a prefilled message — no backend, no data stored.
+- Open Graph image (`static/og-image.png`) and Twitter card metadata for social sharing.
+
 ## Requirements
 
 - Node.js `>=22.17` (tested with `26.14.0`; see `.nvmrc`)

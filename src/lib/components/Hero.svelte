@@ -25,6 +25,7 @@
       <div class="hero-actions">
         <a class="btn btn-primary" href="#projects">View projects <span aria-hidden="true">→</span></a>
         <a class="btn btn-secondary" href={`mailto:${profile.email}`}>Email me</a>
+        <a class="btn btn-secondary" href={profile.cvUrl} download>Download CV</a>
       </div>
     </div>
 

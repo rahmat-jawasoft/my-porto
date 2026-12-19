@@ -67,6 +67,7 @@
       <a href={profile.github[1]} target="_blank" rel="noopener noreferrer" onclick={close}>
         GitHub <span aria-hidden="true">↗</span>
       </a>
+      <a href={profile.cvUrl} download onclick={close}>Download CV</a>
     </nav>
   {/if}
 </header>

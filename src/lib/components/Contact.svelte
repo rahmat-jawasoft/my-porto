@@ -1,6 +1,7 @@
 <script lang="ts">
   import { profile } from '#lib/data/portfolio.ts';
   import { reveal } from '#lib/actions/reveal.ts';
+  import ContactForm from './ContactForm.svelte';
 </script>
 
 <section id="contact" class="contact" aria-labelledby="contact-title" use:reveal>
@@ -18,6 +19,7 @@
     <div class="contact-actions">
       <a class="btn btn-cta" href={`mailto:${profile.email}`}>Email me <span aria-hidden="true">→</span></a>
       <a class="btn btn-ghost" href={profile.phoneHref}>Call / WhatsApp</a>
+      <a class="btn btn-ghost" href={profile.cvUrl} download>Download CV</a>
     </div>
 
     <div class="contact-grid">
@@ -50,6 +52,8 @@
         </a>
       {/each}
     </div>
+
+    <ContactForm />
   </div>
 </section>
 
