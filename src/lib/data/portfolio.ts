@@ -27,8 +27,7 @@ export const profile = {
   email: 'adityaqudaedah@gmail.com',
   phoneHref: 'tel:+6285973162728',
   phoneLabel: '+62 859-7316-2728',
-  // TODO: replace with the real URL supplied by the owner.
-  linkedin: 'https://www.linkedin.com/in/REPLACE-ME',
+  linkedin: 'https://www.linkedin.com/in/rahmatadityaqudaedah',
   github: ['https://github.com/adityaqudaedah', 'https://github.com/rahmat-jawasoft'],
   summary:
     "I'm a frontend-focused software engineer with 3+ years building React and Next.js products — from micro-frontends and data-heavy dashboards to SSO and supply-chain tools. I care about maintainable code and measurable UI improvements.",

@@ -39,6 +39,6 @@ describe('portfolio content', () => {
     expect(profile.phoneHref).toBe('tel:+6285973162728');
     expect(profile.phoneLabel).toBe('+62 859-7316-2728');
     expect(profile.github).toHaveLength(2);
-    expect(profile.linkedin).toBe('https://www.linkedin.com/in/REPLACE-ME');
+    expect(profile.linkedin).toBe('https://www.linkedin.com/in/rahmatadityaqudaedah');
   });
 });

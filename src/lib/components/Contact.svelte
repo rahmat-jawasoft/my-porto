@@ -37,9 +37,7 @@
       </div>
       <a class="contact-item" href={profile.linkedin} target="_blank" rel="noopener noreferrer">
         <span class="item-label">LinkedIn</span>
-        <span class="item-value">
-          linkedin.com/in/… <span class="todo">TODO url</span>
-        </span>
+        <span class="item-value">linkedin.com/in/rahmatadityaqudaedah</span>
         <span class="arrow" aria-hidden="true">↗</span>
         <span class="sr-only"> (opens in new tab)</span>
       </a>
@@ -172,22 +170,6 @@
 
   .arrow {
     font-size: 1rem;
-  }
-
-  .todo {
-    display: inline-block;
-    margin-left: 6px;
-    border: 1px solid currentColor;
-    padding: 0 5px;
-    font-family: var(--font-mono);
-    font-size: 0.6rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    color: var(--accent-2);
-  }
-
-  .contact-item:not(.static):hover .todo {
-    color: var(--border);
   }
 
   @media (max-width: 639px) {

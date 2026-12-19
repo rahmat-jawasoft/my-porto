@@ -37,8 +37,7 @@ export PATH="$HOME/.nvm/versions/node/v26.14.0/bin:$PATH"
 - `src/lib/actions/reveal.ts` — scroll reveal action (skips under reduced motion)
 - `src/app.css` — design tokens, global utilities, reduced-motion rules
 
-## Known placeholder
+## Content updates
 
-`profile.linkedin` is `https://www.linkedin.com/in/REPLACE-ME` until the real URL is supplied.
-Replace it in `src/lib/data/portfolio.ts`, update the test expectation, and remove the `TODO url`
-badge markup in `Contact.svelte`.
+Edit `src/lib/data/portfolio.ts` to update contact details, skills, experience or projects. Keep
+`src/lib/data/portfolio.test.ts` in sync with any content changes.
