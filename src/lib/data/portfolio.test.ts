@@ -1,0 +1,43 @@
+import { describe, expect, it } from 'vitest';
+import { experiences, profile, projects, skillGroups } from './portfolio';
+
+describe('portfolio content', () => {
+  it('contains exactly six curated projects and four experiences', () => {
+    expect(projects).toHaveLength(6);
+    expect(experiences).toHaveLength(4);
+    expect(skillGroups).toHaveLength(4);
+  });
+
+  it('shows the intended projects', () => {
+    expect(projects.map((project) => project.title)).toEqual([
+      'dkriuk-apps',
+      'pokemon-awesome',
+      'order-management-app',
+      'Github-Repositories-Explorer',
+      'ask-by-rahmat',
+      'Ethereum-Evote'
+    ]);
+  });
+
+  it('adds a live demo link to exactly three projects', () => {
+    expect(projects.filter((project) => project.demo)).toHaveLength(3);
+    expect(projects.find((project) => project.title === 'dkriuk-apps')?.demo).toBeUndefined();
+    expect(projects.find((project) => project.title === 'order-management-app')?.demo).toBeUndefined();
+    expect(projects.find((project) => project.title === 'Ethereum-Evote')?.demo).toBeUndefined();
+  });
+
+  it('uses real repository and demo URLs', () => {
+    for (const project of projects) {
+      expect(project.repo.startsWith('https://github.com/')).toBe(true);
+      if (project.demo) expect(project.demo.startsWith('https://')).toBe(true);
+    }
+  });
+
+  it('uses the approved contact values', () => {
+    expect(profile.email).toBe('adityaqudaedah@gmail.com');
+    expect(profile.phoneHref).toBe('tel:+6285973162728');
+    expect(profile.phoneLabel).toBe('+62 859-7316-2728');
+    expect(profile.github).toHaveLength(2);
+    expect(profile.linkedin).toBe('https://www.linkedin.com/in/REPLACE-ME');
+  });
+});
