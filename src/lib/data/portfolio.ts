@@ -74,10 +74,10 @@ export const experiences: Experience[] = [
     location: 'Jakarta, ID',
     period: 'Mar 2025 – Present',
     bullets: [
-      'TWS Member App: built realtime Chat with My Shipmates — logic and UI (May–Jun 2026), tested on iOS and Android; fixed Notebook new-message sending (Dec 2026).',
-      'Makan: built the core UGC reporting and moderation system (Jan 2026), delivered People Search for Find Friends (Feb 2026) and the Profile “Today” Meal Card.',
-      'TWS: fixed the Enhanced/Notebook skin revert, added the ROH Return-to-App button and fixed reunion notifications.',
-      'Migrated the TWS app repository from CodeCommit to GitHub without losing commit history.'
+      'Implemented realtime Chat with My Shipmates for the TWS Member App and fixed Notebook new-message sending.',
+      'Built the core UGC reporting and moderation system, People Search for Find Friends and the Profile “Today” Meal Card for Makan.',
+      'Fixed the Enhanced/Notebook skin revert and reunion notifications, and added the ROH Return-to-App button in TWS.',
+      'Migrated the TWS app repository from CodeCommit to GitHub, preserving the full commit history.'
     ]
   },
   {
