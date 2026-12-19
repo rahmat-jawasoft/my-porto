@@ -26,7 +26,7 @@
 <header id="top" class="navbar">
   <div class="app-shell nav-inner">
     <a class="brand" href="#top" onclick={close} aria-label="Back to top">
-      <span class="monogram" aria-hidden="true">RA</span>
+      <span class="logo" aria-hidden="true">RA</span>
       <span class="brand-name">Rahmat Aditya Qudaedah</span>
     </a>
 
@@ -36,7 +36,12 @@
       {/each}
     </nav>
 
-    <a class="github-pill" href={profile.github[1]} target="_blank" rel="noopener noreferrer">
+    <a
+      class="btn btn-primary github-btn"
+      href={profile.github[1]}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
       <span>GitHub</span>
       <span aria-hidden="true">↗</span>
       <span class="sr-only"> (opens in new tab)</span>
@@ -71,9 +76,8 @@
     position: sticky;
     top: 0;
     z-index: 50;
-    background: rgba(11, 15, 20, 0.72);
-    backdrop-filter: blur(14px);
-    border-bottom: 1px solid var(--border);
+    background: var(--bg);
+    border-bottom: 3px solid var(--border);
   }
 
   .nav-inner {
@@ -87,28 +91,30 @@
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    text-decoration: none;
-    color: var(--text);
     margin-right: auto;
+    text-decoration: none;
   }
 
-  .monogram {
+  .logo {
     display: grid;
     place-items: center;
-    width: 34px;
-    height: 34px;
-    border: 1px solid var(--accent);
-    border-radius: 8px;
-    color: var(--accent);
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    font-weight: 600;
+    width: 38px;
+    height: 38px;
+    border: 2px solid var(--border);
+    border-radius: 999px;
+    background: var(--accent);
+    color: #ffffff;
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    font-weight: 700;
   }
 
   .brand-name {
-    font-family: var(--font-mono);
-    font-size: 0.8125rem;
-    color: var(--text-muted);
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
   }
 
   .desktop-nav {
@@ -117,70 +123,68 @@
   }
 
   .desktop-nav a {
-    color: var(--text-muted);
-    font-size: 0.875rem;
+    padding: 4px 2px;
+    border-bottom: 2px solid transparent;
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
     text-decoration: none;
-    transition: color 160ms ease;
+    transition: border-color 120ms ease, background-color 120ms ease;
   }
 
   .desktop-nav a:hover {
-    color: var(--accent);
+    border-color: var(--border);
+    background: var(--accent-2);
   }
 
-  .github-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    padding: 7px 14px;
-    font-size: 0.8125rem;
-    font-weight: 600;
-    text-decoration: none;
-    transition: border-color 160ms ease, background-color 160ms ease;
-  }
-
-  .github-pill:hover {
-    border-color: var(--accent);
-    background: var(--bg-elevated);
+  .github-btn {
+    padding: 8px 14px;
+    font-size: 0.76rem;
+    box-shadow: 3px 3px 0 var(--border);
   }
 
   .menu-button {
     display: none;
-    width: 40px;
-    height: 40px;
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    background: var(--bg-elevated);
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border: 2px solid var(--border);
+    border-radius: 0;
+    background: var(--accent-2);
     color: var(--text);
-    font-size: 1.125rem;
+    font-size: 1.15rem;
     cursor: pointer;
+    box-shadow: 3px 3px 0 var(--border);
   }
 
   .mobile-menu {
     display: flex;
     flex-direction: column;
-    padding: 8px 16px 16px;
-    border-top: 1px solid var(--border);
-    background: var(--bg-elevated);
+    padding: 6px 16px 18px;
+    border-top: 3px solid var(--border);
+    background: var(--bg);
   }
 
   .mobile-menu a {
     padding: 12px 0;
-    color: var(--text);
+    border-bottom: 1.5px solid var(--border);
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
     text-decoration: none;
-    border-bottom: 1px solid var(--border);
   }
 
   @media (max-width: 767px) {
     .desktop-nav,
-    .github-pill {
+    .github-btn {
       display: none;
     }
 
     .menu-button {
       display: grid;
-      place-items: center;
     }
 
     .brand-name {

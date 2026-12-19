@@ -24,7 +24,7 @@
 
 <Navbar />
 
-<main id="main" class="app-shell">
+<main id="main">
   {@render children()}
 </main>
 

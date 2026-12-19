@@ -4,26 +4,41 @@
   import ProjectCard from './ProjectCard.svelte';
 </script>
 
-<section id="projects" class="section" aria-labelledby="projects-title" use:reveal>
-  <p class="eyebrow">Selected work</p>
-  <h2 id="projects-title" class="section-title">Projects</h2>
-  <p class="caption">A mix of production work, client apps and experiments.</p>
+<section id="projects" class="section" aria-labelledby="projects-title">
+  <div class="app-shell">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">03 / Projects</p>
+        <h2 id="projects-title">Selected<br />work</h2>
+      </div>
+      <p class="lead">A mix of production work, client apps and experiments.</p>
+    </div>
 
-  <div class="grid">
-    {#each projects as project (project.repo)}
-      <ProjectCard {project} />
-    {/each}
+    <div class="grid">
+      {#each projects as project, index (project.repo)}
+        <ProjectCard {project} acid={index % 2 === 1} />
+      {/each}
+    </div>
   </div>
 </section>
 
 <style>
-  .section-title {
+  .section-head {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: end;
+    gap: 32px;
+  }
+
+  .section-head h2 {
     margin-top: 12px;
   }
 
-  .caption {
-    margin-top: 12px;
+  .lead {
+    max-width: 46ch;
+    padding-bottom: 6px;
     color: var(--text-muted);
+    font-size: 0.98rem;
   }
 
   .grid {
@@ -36,6 +51,14 @@
   @media (max-width: 1023px) {
     .grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 899px) {
+    .section-head {
+      grid-template-columns: 1fr;
+      align-items: start;
+      gap: 16px;
     }
   }
 

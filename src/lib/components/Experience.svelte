@@ -4,109 +4,173 @@
 </script>
 
 <section id="experience" class="section" aria-labelledby="experience-title">
-  <p class="eyebrow">Where I've worked</p>
-  <h2 id="experience-title" class="section-title">Experience</h2>
+  <div class="app-shell">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">02 / Experience</p>
+        <h2 id="experience-title">Where I've<br />worked</h2>
+      </div>
+      <p class="lead">
+        Four roles across product companies and education — from payments and supply chain to
+        internal tools.
+      </p>
+    </div>
 
-  <div class="timeline">
-    <div class="timeline-rail" aria-hidden="true"></div>
+    <div class="jobs">
+      {#each experiences as job, index (job.company + job.period)}
+        <article class="job-card card-hover" use:reveal style:--delay={`${index * 80}ms`}>
+          <div class="job-top">
+            <span class="job-index">{String(index + 1).padStart(2, '0')}</span>
+            <span class="period">{job.period}</span>
+          </div>
 
-    {#each experiences as job, index (job.company + job.period)}
-      <article class="job" use:reveal style:--delay={`${index * 80}ms`}>
-        <div class="marker" aria-hidden="true"></div>
-        <div class="job-head">
-          <h3>{job.role}</h3>
-          <p class="period">{job.period}</p>
-        </div>
-        <p class="company">{job.company} <span>· {job.location}</span></p>
-        <ul>
-          {#each job.bullets as bullet (bullet)}
-            <li>{bullet}</li>
-          {/each}
-        </ul>
-      </article>
-    {/each}
+          <div class="job-body">
+            <div class="job-main">
+              <h3>{job.role}</h3>
+              <p class="company">{job.company}</p>
+              <p class="location">{job.location}</p>
+            </div>
+
+            <ul class="bullets">
+              {#each job.bullets as bullet (bullet)}
+                <li>{bullet}</li>
+              {/each}
+            </ul>
+          </div>
+        </article>
+      {/each}
+    </div>
   </div>
 </section>
 
 <style>
-  .section-title {
+  .section-head {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: end;
+    gap: 32px;
+  }
+
+  .section-head h2 {
     margin-top: 12px;
   }
 
-  .timeline {
-    position: relative;
+  .lead {
+    max-width: 46ch;
+    padding-bottom: 6px;
+    color: var(--text-muted);
+    font-size: 0.98rem;
+  }
+
+  .jobs {
+    display: grid;
+    gap: 24px;
     margin-top: 40px;
-    padding-left: 32px;
   }
 
-  .job {
-    position: relative;
-    padding-bottom: 40px;
+  .job-card {
+    background: var(--bg-elevated);
+    padding: 26px 32px 30px;
   }
 
-  .job:last-child {
-    padding-bottom: 0;
-  }
-
-  .marker {
-    position: absolute;
-    left: -38px;
-    top: 7px;
-    width: 15px;
-    height: 15px;
-    border-radius: 999px;
-    border: 2px solid var(--bg);
-    background: var(--accent);
-  }
-
-  .job-head {
+  .job-top {
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
+    align-items: center;
     justify-content: space-between;
-    gap: 8px 16px;
+    gap: 10px;
+    padding-bottom: 16px;
+    margin-bottom: 22px;
+    border-bottom: 2px solid var(--border);
   }
 
-  .job-head h3 {
-    font-size: 1.125rem;
-  }
-
-  .period,
-  .company span {
-    color: var(--text-muted);
+  .job-index {
+    background: var(--accent);
+    color: #ffffff;
+    padding: 3px 9px;
     font-family: var(--font-mono);
-    font-size: 0.8125rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+  }
+
+  .period {
+    border: 1.5px solid var(--border);
+    background: var(--accent-2);
+    padding: 3px 10px;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+
+  .job-body {
+    display: grid;
+    grid-template-columns: 0.9fr 1.6fr;
+    gap: 32px;
+  }
+
+  .job-main h3 {
+    font-size: clamp(1.3rem, 2.2vw, 1.7rem);
+    line-height: 1.05;
   }
 
   .company {
-    margin-top: 6px;
-    color: var(--text);
-    font-size: 0.9375rem;
+    margin-top: 10px;
+    font-weight: 600;
+    line-height: 1.4;
   }
 
-  ul {
-    margin: 14px 0 0;
-    padding-left: 18px;
+  .location {
+    margin-top: 4px;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
     color: var(--text-muted);
-    font-size: 0.9375rem;
   }
 
-  li + li {
-    margin-top: 6px;
+  .bullets {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: var(--text-muted);
+    font-size: 0.95rem;
   }
 
-  li::marker {
-    color: var(--accent);
+  .bullets li {
+    position: relative;
+    padding-left: 20px;
+  }
+
+  .bullets li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 7px;
+    height: 7px;
+    background: var(--accent);
+  }
+
+  @media (max-width: 899px) {
+    .section-head {
+      grid-template-columns: 1fr;
+      align-items: start;
+      gap: 16px;
+    }
+
+    .job-body {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
   }
 
   @media (max-width: 639px) {
-    .timeline {
-      padding-left: 20px;
-    }
-
-    .timeline-rail,
-    .marker {
-      display: none;
+    .job-card {
+      padding: 22px;
     }
   }
 </style>

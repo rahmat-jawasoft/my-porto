@@ -32,7 +32,12 @@ export const profile = {
   github: ['https://github.com/adityaqudaedah', 'https://github.com/rahmat-jawasoft'],
   summary:
     "I'm a frontend-focused software engineer with 3+ years building React and Next.js products — from micro-frontends and data-heavy dashboards to SSO and supply-chain tools. I care about maintainable code and measurable UI improvements.",
-  stats: ['3+ years experience', '6 featured projects', '2 GitHub profiles']
+  stats: ['3+ years experience', '6 featured projects', '2 GitHub profiles'],
+  statItems: [
+    { value: '3+', label: 'Years experience' },
+    { value: '6', label: 'Featured projects' },
+    { value: '2', label: 'GitHub profiles' }
+  ]
 };
 
 export const education = {
