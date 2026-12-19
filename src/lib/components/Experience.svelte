@@ -33,13 +33,7 @@
 
             <ul class="bullets">
               {#each job.bullets as bullet (bullet)}
-                <li>
-                  {#each bullet.split(/(#\d+)/) as part, partIndex (partIndex)}
-                    {#if part.startsWith('#')}
-                      <span class="issue">{part}</span>
-                    {:else}{part}{/if}
-                  {/each}
-                </li>
+                <li>{bullet}</li>
               {/each}
             </ul>
           </div>
@@ -159,14 +153,6 @@
     width: 7px;
     height: 7px;
     background: var(--accent);
-  }
-
-  .issue {
-    font-family: var(--font-mono);
-    font-size: 0.9em;
-    font-weight: 600;
-    color: var(--accent);
-    white-space: nowrap;
   }
 
   @media (max-width: 899px) {

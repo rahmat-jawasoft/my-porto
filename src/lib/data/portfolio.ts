@@ -75,10 +75,10 @@ export const experiences: Experience[] = [
     period: 'Mar 2025 – Present',
     bullets: [
       'Delivered 74 closed issues across TWS and Jawasoft (64 TWS / 10 JS) with 100% JSSteady check-in compliance.',
-      'TWS Member App: built realtime Chat with My Shipmates — logic and UI (#19619, #19617, May–Jun 2026), tested on iOS and Android; fixed Notebook new-message sending (#20853, Dec 2026).',
-      'Makan: built the core UGC reporting and moderation system (#16356, Jan 2026), a dependency for External TestFlight and App Store compliance; delivered People Search for Find Friends (#16960, Feb 2026), the Profile “Today” Meal Card (#17126) and the App Review Guidelines audit (#17471).',
-      'TWS: fixed the Enhanced/Notebook skin revert with positive user feedback (#20184), added the ROH Return-to-App button (#14305), simplified Large Photo Plaque instructions (#20446) and fixed reunion notifications (#18018).',
-      'Migrated the TWS app repository from CodeCommit to GitHub without losing commit history (#19662).'
+      'TWS Member App: built realtime Chat with My Shipmates — logic and UI (May–Jun 2026), tested on iOS and Android; fixed Notebook new-message sending (Dec 2026).',
+      'Makan: built the core UGC reporting and moderation system (Jan 2026), a dependency for External TestFlight and App Store compliance; delivered People Search for Find Friends (Feb 2026), the Profile “Today” Meal Card and the App Review Guidelines audit.',
+      'TWS: fixed the Enhanced/Notebook skin revert with positive user feedback, added the ROH Return-to-App button, simplified Large Photo Plaque instructions and fixed reunion notifications.',
+      'Migrated the TWS app repository from CodeCommit to GitHub without losing commit history.'
     ]
   },
   {
