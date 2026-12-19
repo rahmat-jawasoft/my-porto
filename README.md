@@ -14,6 +14,33 @@ curated from the CV and the `adityaqudaedah` / `rahmat-jawasoft` GitHub accounts
 
 - Node.js `>=22.17` (tested with `26.14.0`; see `.nvmrc`)
 
+## Deploy to Cloudflare Pages
+
+This site is fully static (`@sveltejs/adapter-static`, all routes prerendered). No server, no
+environment secrets required.
+
+**Git integration (recommended)**
+
+1. In Cloudflare Dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
+2. Select `rahmat-jawasoft/my-porto`.
+3. Build settings:
+   - Framework preset: **SvelteKit** (or leave blank)
+   - Build command: `npm run build`
+   - Build output directory: `build`
+   - Root directory: leave empty
+4. Add environment variable `NODE_VERSION` = `22.17.0` (or newer).
+5. Deploy. Every push to `main` triggers a new deployment.
+
+**Direct upload (alternative)**
+
+```bash
+npm run build
+npx wrangler pages deploy build --project-name my-porto
+```
+
+The `build/` directory contains `index.html`, hashed JS/CSS and the static files `favicon.svg`,
+`avatar-caricature.jpg`, `og-image.png` and `rahmat-aditya-qudaedah-cv.pdf`.
+
 ## Commands
 
 ```bash
